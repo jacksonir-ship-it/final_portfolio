@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izaac Jackson | Web Portfolio</title>
+
+  <!-- Cooler clean font -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="hero-title">Izaac Jackson</h1>
+      <p class="hero-subtitle">
+        Fashion Merchandising • ClayHouse Live • Web Dev Student
+      </p>
+
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#feature-looks">Looks</a>
+        <a href="#music">Music</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ABOUT + MODE BUTTON -->
+    <section id="about" class="card">
+      <button id="modeToggle" class="mode-btn">Toggle Mode</button>
+
+      <h2>About Me</h2>
+      <p>
+        My name is Izaac Jackson. I am a senior at Virginia Commonwealth
+        University, graduating this semester with a major in Fashion Merchandising and
+        two minors in Business and Mass Communications.
+      </p>
+      <p>
+        I’m into art, fashion, designing, music, creativity, and modeling. While
+        at VCU I started my own business called ClayHouse Live. It began
+        as a music promotion idea and turned into a whole creative space.
+      </p>
+      <p>
+        With ClayHouse Live, I set up and promote local and national music artists to
+        play shows in Richmond. I work with all kinds of genres. I also bring in local
+        vendors – fashion, jewelry, and other artists – so people can sell and show off
+        their work at the events.
+      </p>
+      <p>
+        I’ve also done fashion runway modeling, including being selected to model in
+        Threaded Men’s Fashion Week in Richmond. I walked in multiple
+        shows for local designers over two weeks.
+      </p>
+      <p>
+        My goal is to build all of this in New York, keep growing ClayHouse,
+        and one day design and promote my own fashion line. The web design skills I’m
+        learning help me share all of this online in a way that feels like me.
+      </p>
+    </section>
+
+    <!-- FEATURED LOOKS -->
+    <section id="feature-looks" class="card">
+      <h2>Featured Looks</h2>
+      <p>
+        A closer look at some recent fashion work and the style I like being part of.
+      </p>
+
+      <div class="feature-looks-grid">
+        <figure>
+          <img src="images/runway-look-dearsylf.jpg" alt="Runway look in a Dear Sylf sweater">
+          <figcaption>Runway for Dear Sylf at Threaded Men’s Fashion Week</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/threaded-fit.jpg" alt="Two models in bold outfits at a fashion event">
+          <figcaption>Styled looks from local Richmond designers</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CLAYHOUSE MUSIC -->
+    <section id="music" class="card">
+      <h2>ClayHouse Sound</h2>
+      <p>
+        A short preview of the kind of sound and energy I like for ClayHouse Live shows.
+      </p>
+      <audio controls>
+        <!-- Put your actual MP3 file in the "audio" folder and make sure the name matches -->
+        <source src="audio/clayhouse-track.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <p>
+        These are some of the projects I built in my web development class.
+      </p>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="music">Music</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="web music">
+          <h3>Music Player</h3>
+          <p>
+            A simple music player using HTML, CSS, and JavaScript.
+          </p>
+          <a href="https://jacksonir-ship-it.github.io/music-player/" target="_blank">Open</a>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <h3>Number Game</h3>
+          <p>
+            A number guessing game that uses random numbers and basic logic.
+          </p>
+          <a href="https://jacksonir-ship-it.github.io/numbergame/" target="_blank">Open</a>
+        </article>
+
+        <article class="project-card" data-category="web music">
+          <h3>Lyrics Search</h3>
+          <p>
+            A small app where you can search for song lyrics.
+          </p>
+          <a href="https://jacksonir-ship-it.github.io/searchlyrics/" target="_blank">Open</a>
+        </article>
+
+        <article class="project-card" data-category="web music">
+          <h3>Virtual Piano</h3>
+          <p>
+            A piano in the browser that plays notes when you click or press keys.
+          </p>
+          <a href="https://jacksonir-ship-it.github.io/buildapiano/" target="_blank">Open</a>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <h3>Insect Game</h3>
+          <p>
+            A small game where you click insects on the screen to score points.
+          </p>
+          <a href="https://jacksonir-ship-it.github.io/insectgame/" target="_blank">Open</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="card">
+      <h2>ClayHouse Gallery</h2>
+      <p>
+        Photos from ClayHouse Live events and shows around Richmond.
+      </p>
+      <div class="gallery-grid">
+        <figure>
+          <img src="images/clayhouse-crowd.jpg" alt="ClayHouse wall and crowd">
+          <figcaption>ClayHouse crowd in front of the mural wall</figcaption>
+        </figure>
+        <figure>
+          <img src="images/vendor-booth.jpg" alt="Colorful sweatshirts at a vendor booth">
+          <figcaption>Vendor space with custom graphic pieces</figcaption>
+        </figure>
+        <figure>
+          <img src="images/clayhouse-party.jpg" alt="ClayHouse party with DJ and lights">
+          <figcaption>Late-night ClayHouse event with music and lights</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+      <h2>Contact Me</h2>
+      <p>
+        If you want to connect about a show, a collab, or a project, you can reach out
+        here or hit my email/Instagram.
+      </p>
+
+      <div class="contact-info">
+        <p>Email:
+          <a href="mailto:izaacjackson1@gmail.com">izaacjackson1@gmail.com</a>
+        </p>
+        <p>Instagram (Personal):
+          <a href="https://www.instagram.com/izaacjackson?igsh=MW14b2xmc2I5ZG02Mw==" target="_blank">@izaacjackson</a>
+        </p>
+        <p>Instagram (ClayHouse Live):
+          <a href="https://www.instagram.com/clayhouselive?igsh=MWh6cHoyZXNlOHFyZw==" target="_blank">@clayhouselive</a>
+        </p>
+      </div>
+
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+
+        <label for="emailInput">Email</label>
+        <input id="emailInput" type="email" placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="What are you working on?"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="formStatus" class="form-status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Izaac Jackson • Web Dev Final</p>
+  </footer>
+</body>
+</html>
